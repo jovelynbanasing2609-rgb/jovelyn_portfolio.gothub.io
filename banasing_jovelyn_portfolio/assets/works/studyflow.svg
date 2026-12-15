@@ -1,0 +1,274 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-labelledby="sfTitle sfDesc">
+    <title id="sfTitle">StudyFlow mobile UI mockup</title>
+    <desc id="sfDesc">Three mobile app screens for a student focus and planning app, shown on a violet gradient background with soft glows.</desc>
+
+    <defs>
+        <linearGradient id="sfBg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#241448"/>
+            <stop offset="0.5" stop-color="#3b1d6e"/>
+            <stop offset="1" stop-color="#0e1a3a"/>
+        </linearGradient>
+        <radialGradient id="sfGlowA" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#a78bfa" stop-opacity="0.55"/>
+            <stop offset="1" stop-color="#a78bfa" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="sfGlowB" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#22d3ee" stop-opacity="0.35"/>
+            <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="sfAccent" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#c4b5fd"/>
+            <stop offset="0.5" stop-color="#a78bfa"/>
+            <stop offset="1" stop-color="#67e8f9"/>
+        </linearGradient>
+        <linearGradient id="sfButton" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#a78bfa"/>
+            <stop offset="1" stop-color="#67e8f9"/>
+        </linearGradient>
+        <linearGradient id="sfCardViolet" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#6d4bc0"/>
+            <stop offset="1" stop-color="#3b2a78"/>
+        </linearGradient>
+        <pattern id="sfGrid" width="50" height="50" patternUnits="userSpaceOnUse">
+            <path d="M50 0 H0 V50" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+        </pattern>
+        <filter id="sfShadow" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="16"/>
+        </filter>
+        <filter id="sfSoft" x="-50%" y="-50%" width="200%" height="200%">
+            <feGaussianBlur stdDeviation="8"/>
+        </filter>
+    </defs>
+
+    <rect width="1000" height="750" fill="url(#sfBg)"/>
+    <rect width="1000" height="750" fill="url(#sfGrid)"/>
+    <circle cx="300" cy="180" r="340" fill="url(#sfGlowA)"/>
+    <circle cx="800" cy="620" r="320" fill="url(#sfGlowB)"/>
+
+    <!-- Presentation text -->
+    <text x="60" y="70" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="18" font-weight="700" letter-spacing="4">STUDYFLOW</text>
+    <text x="60" y="90" fill="#b7a8de" font-family="Consolas, monospace" font-size="9" letter-spacing="2">FOCUS MADE SIMPLE · MOBILE UI CONCEPT</text>
+    <text x="940" y="70" text-anchor="end" fill="#b7a8de" font-family="Consolas, monospace" font-size="9" letter-spacing="2">FIGMA · 2026</text>
+    <text x="940" y="90" text-anchor="end" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600" letter-spacing="1">3 SCREENS</text>
+
+    <!-- Ambient shadows -->
+    <ellipse cx="210" cy="640" rx="110" ry="26" fill="#050914" opacity="0.55" filter="url(#sfShadow)"/>
+    <ellipse cx="510" cy="630" rx="120" ry="30" fill="#050914" opacity="0.6" filter="url(#sfShadow)"/>
+    <ellipse cx="790" cy="640" rx="110" ry="26" fill="#050914" opacity="0.55" filter="url(#sfShadow)"/>
+    <ellipse cx="510" cy="400" rx="210" ry="240" fill="#a78bfa" opacity="0.12" filter="url(#sfSoft)"/>
+
+    <!-- ============ PHONE 1 · FOCUS ============ -->
+    <g transform="translate(110 190) rotate(-7 100 210)">
+        <rect x="0" y="0" width="200" height="420" rx="30" fill="#0b1020" stroke="#5b4a86" stroke-width="2"/>
+        <rect x="8" y="8" width="184" height="404" rx="23" fill="#0b1224"/>
+        <rect x="78" y="15" width="44" height="11" rx="5.5" fill="#070b15"/>
+        <rect x="-3" y="96" width="3" height="26" rx="1.5" fill="#4b3d70"/>
+        <rect x="-3" y="132" width="3" height="42" rx="1.5" fill="#4b3d70"/>
+        <rect x="200" y="110" width="3" height="54" rx="1.5" fill="#4b3d70"/>
+
+        <g font-family="Inter, Segoe UI, sans-serif">
+            <text x="22" y="40" fill="#dfe6f5" font-size="8" font-weight="600">9:41</text>
+            <rect x="154" y="34" width="14" height="7" rx="2" fill="none" stroke="#7d8aa5" stroke-width="1"/>
+            <rect x="156" y="36" width="8" height="3" rx="1" fill="#7d8aa5"/>
+            <rect x="171" y="34" width="9" height="7" rx="1.5" fill="#7d8aa5" opacity="0.5"/>
+
+            <text x="22" y="66" fill="#8d99b3" font-size="7" font-weight="600" letter-spacing="1.4">FOCUS SESSION</text>
+
+            <circle cx="100" cy="145" r="54" fill="none" stroke="#1c2740" stroke-width="9"/>
+            <circle cx="100" cy="145" r="54" fill="none" stroke="url(#sfAccent)" stroke-width="9" stroke-linecap="round" stroke-dasharray="339" stroke-dashoffset="95" transform="rotate(-90 100 145)"/>
+            <text x="100" y="148" text-anchor="middle" fill="#ffffff" font-size="27" font-weight="600">25:00</text>
+            <text x="100" y="164" text-anchor="middle" fill="#7d8aa5" font-size="7">remaining</text>
+
+            <text x="100" y="222" text-anchor="middle" fill="#cbd5e8" font-size="9" font-weight="500">Deep work · UI mockup</text>
+            <text x="100" y="236" text-anchor="middle" fill="#6d7995" font-size="7">Session 2 of 4</text>
+
+            <rect x="22" y="252" width="156" height="36" rx="18" fill="url(#sfButton)"/>
+            <text x="100" y="275" text-anchor="middle" fill="#07101d" font-size="9" font-weight="700">Start focus</text>
+
+            <g>
+                <circle cx="76" cy="310" r="5" fill="#67e8f9"/>
+                <circle cx="92" cy="310" r="5" fill="#a78bfa"/>
+                <circle cx="108" cy="310" r="5" fill="#2a3654"/>
+                <circle cx="124" cy="310" r="5" fill="#2a3654"/>
+            </g>
+            <text x="100" y="330" text-anchor="middle" fill="#6d7995" font-size="7">2 of 4 sessions complete</text>
+
+            <rect x="22" y="344" width="156" height="34" rx="10" fill="#101a30" stroke="#1e2a44"/>
+            <text x="34" y="358" fill="#a78bfa" font-size="7" font-weight="600">TODAY’S NOTE</text>
+            <text x="34" y="370" fill="#c3cddf" font-size="7.5">One thing at a time.</text>
+
+            <g fill="#2a3654">
+                <rect x="22" y="390" width="26" height="3" rx="1.5"/>
+                <rect x="68" y="390" width="26" height="3" rx="1.5"/>
+                <rect x="114" y="390" width="26" height="3" rx="1.5"/>
+                <rect x="160" y="390" width="18" height="3" rx="1.5"/>
+            </g>
+        </g>
+    </g>
+
+    <!-- ============ PHONE 2 · TODAY ============ -->
+    <g transform="translate(400 150)">
+        <rect x="0" y="0" width="210" height="440" rx="32" fill="#0b1020" stroke="#6d5a9c" stroke-width="2"/>
+        <rect x="8" y="8" width="194" height="424" rx="25" fill="#0b1224"/>
+        <rect x="82" y="15" width="46" height="11" rx="5.5" fill="#070b15"/>
+        <rect x="-3" y="100" width="3" height="28" rx="1.5" fill="#4b3d70"/>
+        <rect x="-3" y="138" width="3" height="44" rx="1.5" fill="#4b3d70"/>
+        <rect x="210" y="116" width="3" height="56" rx="1.5" fill="#4b3d70"/>
+
+        <g font-family="Inter, Segoe UI, sans-serif">
+            <text x="22" y="40" fill="#dfe6f5" font-size="8" font-weight="600">9:41</text>
+            <rect x="164" y="34" width="14" height="7" rx="2" fill="none" stroke="#7d8aa5" stroke-width="1"/>
+            <rect x="166" y="36" width="8" height="3" rx="1" fill="#7d8aa5"/>
+            <rect x="181" y="34" width="9" height="7" rx="1.5" fill="#7d8aa5" opacity="0.5"/>
+
+            <text x="22" y="64" fill="#8d99b3" font-size="7">Good morning,</text>
+            <text x="22" y="82" fill="#ffffff" font-size="17" font-weight="600">Jovelyn</text>
+            <circle cx="180" cy="70" r="14" fill="#2a2144"/>
+            <text x="180" y="74" text-anchor="middle" fill="#d8ccff" font-size="8" font-weight="600">JB</text>
+
+            <g>
+                <rect x="22" y="96" width="24" height="32" rx="8" fill="#151f36"/>
+                <rect x="52" y="96" width="24" height="32" rx="8" fill="#a78bfa" fill-opacity="0.2" stroke="#a78bfa" stroke-opacity="0.5"/>
+                <rect x="82" y="96" width="24" height="32" rx="8" fill="#151f36"/>
+                <rect x="112" y="96" width="24" height="32" rx="8" fill="#151f36"/>
+                <rect x="142" y="96" width="24" height="32" rx="8" fill="#151f36"/>
+                <g fill="#6d7995" font-size="6.5" text-anchor="middle">
+                    <text x="34" y="110">M</text><text x="64" y="110">T</text><text x="94" y="110">W</text><text x="124" y="110">T</text><text x="154" y="110">F</text>
+                </g>
+                <g fill="#c3cddf" font-size="7" text-anchor="middle" font-weight="600">
+                    <text x="34" y="121">14</text><text x="64" y="121">15</text><text x="94" y="121">16</text><text x="124" y="121">17</text><text x="154" y="121">18</text>
+                </g>
+            </g>
+
+            <rect x="22" y="140" width="166" height="54" rx="12" fill="url(#sfCardViolet)" stroke="#a78bfa" stroke-opacity="0.35"/>
+            <text x="34" y="156" fill="#d8ccff" font-size="6.5" font-weight="600" letter-spacing="1.2">NEXT UP</text>
+            <text x="34" y="171" fill="#ffffff" font-size="9" font-weight="600">Game design document</text>
+            <text x="34" y="183" fill="#cbbdf2" font-size="7">Due 11:59 PM · 70% done</text>
+            <rect x="136" y="158" width="40" height="22" rx="11" fill="#ffffff" fill-opacity="0.12"/>
+            <text x="156" y="172" text-anchor="middle" fill="#ffffff" font-size="8">Edit</text>
+
+            <text x="22" y="216" fill="#8d99b3" font-size="7" font-weight="600" letter-spacing="1.4">TODAY’S TASKS</text>
+
+            <g>
+                <rect x="22" y="226" width="166" height="34" rx="9" fill="#101a30" stroke="#1e2a44"/>
+                <rect x="30" y="236" width="13" height="13" rx="4" fill="#a78bfa"/>
+                <path d="M33 242 l3 3 5 -6" fill="none" stroke="#0b1224" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="50" y="242" fill="#9aa6c0" font-size="8" text-decoration="line-through">Sketch level 3 layout</text>
+                <text x="50" y="252" fill="#5f6b84" font-size="6.5">Game design</text>
+
+                <rect x="22" y="266" width="166" height="34" rx="9" fill="#101a30" stroke="#1e2a44"/>
+                <rect x="30" y="276" width="13" height="13" rx="4" fill="none" stroke="#5f6b84" stroke-width="1.4"/>
+                <text x="50" y="282" fill="#dfe6f5" font-size="8">Animate idle pose</text>
+                <text x="50" y="292" fill="#5f6b84" font-size="6.5">Animation · 2:00 PM</text>
+
+                <rect x="22" y="306" width="166" height="34" rx="9" fill="#101a30" stroke="#1e2a44"/>
+                <rect x="30" y="316" width="13" height="13" rx="4" fill="none" stroke="#5f6b84" stroke-width="1.4"/>
+                <text x="50" y="322" fill="#dfe6f5" font-size="8">Export UI screens</text>
+                <text x="50" y="332" fill="#5f6b84" font-size="6.5">Figma · 5:30 PM</text>
+            </g>
+
+            <rect x="22" y="352" width="166" height="38" rx="10" fill="#101a30" stroke="#1e2a44"/>
+            <text x="34" y="367" fill="#c3cddf" font-size="7" font-weight="600">3 of 5 done this week</text>
+            <rect x="34" y="374" width="142" height="5" rx="2.5" fill="#1b2740"/>
+            <rect x="34" y="374" width="85" height="5" rx="2.5" fill="url(#sfAccent)"/>
+
+            <g fill="#2a3654">
+                <rect x="22" y="410" width="26" height="3" rx="1.5"/>
+                <rect x="68" y="410" width="26" height="3" rx="1.5"/>
+                <rect x="114" y="410" width="26" height="3" rx="1.5"/>
+                <rect x="160" y="410" width="26" height="3" rx="1.5"/>
+            </g>
+            <circle cx="129" cy="402" r="3" fill="#a78bfa"/>
+        </g>
+    </g>
+
+    <!-- ============ PHONE 3 · NOTES ============ -->
+    <g transform="translate(700 190) rotate(7 100 210)">
+        <rect x="0" y="0" width="200" height="420" rx="30" fill="#0b1020" stroke="#5b4a86" stroke-width="2"/>
+        <rect x="8" y="8" width="184" height="404" rx="23" fill="#0b1224"/>
+        <rect x="78" y="15" width="44" height="11" rx="5.5" fill="#070b15"/>
+        <rect x="-3" y="96" width="3" height="26" rx="1.5" fill="#4b3d70"/>
+        <rect x="200" y="110" width="3" height="54" rx="1.5" fill="#4b3d70"/>
+
+        <g font-family="Inter, Segoe UI, sans-serif">
+            <text x="22" y="40" fill="#dfe6f5" font-size="8" font-weight="600">9:41</text>
+            <rect x="154" y="34" width="14" height="7" rx="2" fill="none" stroke="#7d8aa5" stroke-width="1"/>
+            <rect x="156" y="36" width="8" height="3" rx="1" fill="#7d8aa5"/>
+            <rect x="171" y="34" width="9" height="7" rx="1.5" fill="#7d8aa5" opacity="0.5"/>
+
+            <text x="22" y="66" fill="#ffffff" font-size="17" font-weight="600">Notes</text>
+            <rect x="146" y="52" width="32" height="20" rx="10" fill="#a78bfa" fill-opacity="0.15"/>
+            <text x="162" y="66" text-anchor="middle" fill="#c4b5fd" font-size="7" font-weight="600">New</text>
+
+            <rect x="22" y="78" width="156" height="26" rx="13" fill="#101a30" stroke="#1e2a44"/>
+            <circle cx="36" cy="91" r="4" fill="none" stroke="#5f6b84" stroke-width="1.2"/>
+            <path d="M39 94 l3 3" stroke="#5f6b84" stroke-width="1.2" stroke-linecap="round"/>
+            <text x="48" y="94" fill="#5f6b84" font-size="7">Search notes…</text>
+
+            <g>
+                <rect x="22" y="116" width="38" height="17" rx="8.5" fill="#a78bfa" fill-opacity="0.16"/>
+                <text x="41" y="127" text-anchor="middle" fill="#c4b5fd" font-size="6.5">class</text>
+                <rect x="66" y="116" width="40" height="17" rx="8.5" fill="#151f36"/>
+                <text x="86" y="127" text-anchor="middle" fill="#7d8aa5" font-size="6.5">ideas</text>
+                <rect x="112" y="116" width="44" height="17" rx="8.5" fill="#151f36"/>
+                <text x="134" y="127" text-anchor="middle" fill="#7d8aa5" font-size="6.5">game</text>
+            </g>
+
+            <g>
+                <rect x="22" y="146" width="156" height="54" rx="10" fill="#101a30" stroke="#1e2a44"/>
+                <rect x="22" y="146" width="4" height="54" rx="2" fill="#67e8f9"/>
+                <text x="36" y="162" fill="#dfe6f5" font-size="8" font-weight="600">Puzzle ideas</text>
+                <text x="36" y="174" fill="#7d8aa5" font-size="6.5" line-height="1.4">Mirror rooms · light bridges ·</text>
+                <text x="36" y="184" fill="#7d8aa5" font-size="6.5">one-way vines</text>
+                <text x="36" y="194" fill="#5f6b84" font-size="6">Edited 2h ago</text>
+
+                <rect x="22" y="208" width="156" height="54" rx="10" fill="#101a30" stroke="#1e2a44"/>
+                <rect x="22" y="208" width="4" height="54" rx="2" fill="#f9a8d4"/>
+                <text x="36" y="224" fill="#dfe6f5" font-size="8" font-weight="600">Color script — forest</text>
+                <text x="36" y="236" fill="#7d8aa5" font-size="6.5">Cool base, cyan glow,</text>
+                <text x="36" y="246" fill="#7d8aa5" font-size="6.5">warm accents on props</text>
+                <text x="36" y="256" fill="#5f6b84" font-size="6">Edited yesterday</text>
+
+                <rect x="22" y="270" width="156" height="54" rx="10" fill="#101a30" stroke="#1e2a44"/>
+                <rect x="22" y="270" width="4" height="54" rx="2" fill="#fcd34d"/>
+                <text x="36" y="286" fill="#dfe6f5" font-size="8" font-weight="600">Pitch checklist</text>
+                <text x="36" y="298" fill="#7d8aa5" font-size="6.5">Hook · loop · art pillar ·</text>
+                <text x="36" y="308" fill="#7d8aa5" font-size="6.5">scope · timeline</text>
+                <text x="36" y="318" fill="#5f6b84" font-size="6">Edited 3d ago</text>
+            </g>
+
+            <circle cx="162" cy="352" r="17" fill="url(#sfButton)"/>
+            <path d="M162 345 v14 M155 352 h14" stroke="#07101d" stroke-width="2" stroke-linecap="round"/>
+
+            <g fill="#2a3654">
+                <rect x="22" y="390" width="26" height="3" rx="1.5"/>
+                <rect x="68" y="390" width="26" height="3" rx="1.5"/>
+                <rect x="114" y="390" width="26" height="3" rx="1.5"/>
+                <rect x="160" y="390" width="18" height="3" rx="1.5"/>
+            </g>
+            <circle cx="77" cy="382" r="3" fill="#67e8f9"/>
+        </g>
+    </g>
+
+    <!-- Floating UI notes -->
+    <g font-family="Inter, Segoe UI, sans-serif">
+        <rect x="58" y="104" width="128" height="34" rx="17" fill="#0b1020" fill-opacity="0.9" stroke="#67e8f9" stroke-opacity="0.3"/>
+        <circle cx="76" cy="121" r="4" fill="#67e8f9"/>
+        <text x="88" y="117" fill="#7d8aa5" font-size="6.5" letter-spacing="1">FOCUS TIMER</text>
+        <text x="88" y="128" fill="#dffbff" font-size="7.5">25 min · deep work</text>
+
+        <rect x="790" y="112" width="142" height="34" rx="17" fill="#0b1020" fill-opacity="0.9" stroke="#fcd34d" stroke-opacity="0.28"/>
+        <circle cx="808" cy="129" r="4" fill="#fcd34d"/>
+        <text x="820" y="125" fill="#7d8aa5" font-size="6.5" letter-spacing="1">DUE SOON</text>
+        <text x="820" y="136" fill="#fff4d6" font-size="7.5">3 tasks this week</text>
+
+        <rect x="760" y="602" width="166" height="34" rx="17" fill="#0b1020" fill-opacity="0.9" stroke="#a78bfa" stroke-opacity="0.3"/>
+        <circle cx="778" cy="619" r="4" fill="#6ee7b7"/>
+        <text x="790" y="615" fill="#7d8aa5" font-size="6.5" letter-spacing="1">SYNCED</text>
+        <text x="790" y="626" fill="#d9fbe9" font-size="7.5">across all your devices</text>
+    </g>
+
+    <!-- Footer -->
+    <text x="60" y="704" fill="#b7a8de" font-family="Consolas, monospace" font-size="8.5" letter-spacing="1.5">01 FOCUS · 02 TODAY · 03 NOTES</text>
+    <text x="940" y="704" text-anchor="end" fill="#8d80ad" font-family="Consolas, monospace" font-size="8.5" letter-spacing="1.5">STUDYFLOW / UI STUDY</text>
+</svg>

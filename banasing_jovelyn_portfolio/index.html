@@ -1,0 +1,669 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070a14">
+    <meta name="description" content="Portfolio of Jovelyn Banasing, a 2nd Year BSEMC student at the State University of Northern Negros (SUNN), exploring game development, digital art, and interactive media.">
+    <title>Jovelyn Banasing — BSEMC Portfolio</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+    <header class="site-header" id="siteHeader">
+        <div class="shell header-inner">
+            <input class="nav-check" type="checkbox" id="nav-toggle" tabindex="-1" aria-hidden="true">
+            <a class="brand" href="#home">
+                <span class="brand-mark" aria-hidden="true">JB</span>
+                <span class="brand-text">
+                    <span class="brand-name">Jovelyn Banasing</span>
+                    <span class="brand-sub">BSEMC · SUNN</span>
+                </span>
+            </a>
+
+            <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+                <a href="#home" data-nav>Home</a>
+                <a href="#about" data-nav>About</a>
+                <a href="#skills" data-nav>Skills</a>
+                <a href="#projects" data-nav>Projects</a>
+                <a href="#works" data-nav>Creative works</a>
+                <a href="#contact" data-nav>Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="btn btn-small btn-primary" type="button" id="editToggle" aria-pressed="false">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                    <span id="editToggleText">Edit</span>
+                </button>
+                <label class="nav-burger" for="nav-toggle" aria-label="Toggle navigation" tabindex="0">
+                    <span></span><span></span><span></span>
+                </label>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+        <!-- ============ HOME / HERO ============ -->
+        <section class="hero" id="home">
+            <div class="hero-bg" aria-hidden="true">
+                <span class="orb orb-1"></span>
+                <span class="orb orb-2"></span>
+                <span class="orb orb-3"></span>
+                <span class="grid-lines"></span>
+            </div>
+
+            <div class="shell hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow reveal"><span class="pulse-dot" aria-hidden="true"></span><span data-edit="hero-eyebrow">Portfolio · 2026 · BSEMC</span></p>
+                    <h1 class="reveal" style="--d:.06s">Jovelyn<br><span class="grad">Banasing</span></h1>
+                    <p class="hero-role reveal" style="--d:.12s">BSEMC Student · 2nd Year · SUNN</p>
+                    <p class="hero-lede reveal" style="--d:.18s" data-edit="hero-lede">
+                        BSEMC student exploring game development, digital art, interactive media, and creative
+                        technology — turning ideas into things people can play, click, and feel.
+                    </p>
+                    <div class="hero-actions reveal" style="--d:.24s">
+                        <a class="btn btn-primary" href="#projects">View my projects <span aria-hidden="true">→</span></a>
+                        <a class="btn btn-ghost" href="#contact">Let's connect</a>
+                    </div>
+                    <dl class="hero-stats reveal" style="--d:.3s">
+                        <div>
+                            <dt>Year level</dt>
+                            <dd><strong data-edit="stat-year">2nd</strong> Year</dd>
+                        </div>
+                        <div>
+                            <dt>Program</dt>
+                            <dd><strong data-edit="stat-program">BSEMC</strong></dd>
+                        </div>
+                        <div>
+                            <dt>University</dt>
+                            <dd><strong data-edit="stat-school">SUNN</strong></dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div class="hero-visual reveal" style="--d:.15s">
+                    <div class="portrait-frame">
+                        <div class="portrait media" data-media>
+                            <img src="assets/profile/avatar.svg"
+                                 alt="Stylized digital portrait of Jovelyn Banasing wearing headphones and a violet hoodie, surrounded by code and pixel sparkles"
+                                 width="800" height="900" data-edit-img="avatar">
+                        </div>
+                        <div class="float-card float-a">
+                            <span class="float-icon" aria-hidden="true">✦</span>
+                            <span>
+                                <small>Currently building</small>
+                                <strong data-edit="hero-current">Lumen — a 2D puzzle platformer</strong>
+                            </span>
+                        </div>
+                        <div class="float-card float-b">
+                            <span class="status-dot" aria-hidden="true"></span>
+                            <span>
+                                <small>Open to</small>
+                                <strong data-edit="hero-open">collaborations &amp; feedback</strong>
+                            </span>
+                        </div>
+                    </div>
+                    <p class="hero-note" data-edit="hero-note">Original SVG character art · 2026</p>
+                </div>
+            </div>
+
+            <div class="ticker" aria-hidden="true">
+                <div class="ticker-track">
+                    <span>Game development</span><span class="tick-star">✦</span>
+                    <span>Digital illustration</span><span class="tick-star">✦</span>
+                    <span>UI &amp; UX</span><span class="tick-star">✦</span>
+                    <span>Interactive media</span><span class="tick-star">✦</span>
+                    <span>Storytelling</span><span class="tick-star">✦</span>
+                    <span>3D &amp; motion</span><span class="tick-star">✦</span>
+                    <span>Game development</span><span class="tick-star">✦</span>
+                    <span>Digital illustration</span><span class="tick-star">✦</span>
+                    <span>UI &amp; UX</span><span class="tick-star">✦</span>
+                    <span>Interactive media</span><span class="tick-star">✦</span>
+                    <span>Storytelling</span><span class="tick-star">✦</span>
+                    <span>3D &amp; motion</span><span class="tick-star">✦</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ ABOUT ============ -->
+        <section class="section" id="about">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <p class="eyebrow">01 — About me</p>
+                    <h2>A creative technologist <span class="grad">in training.</span></h2>
+                    <p class="lead" data-edit="about-lead">
+                        Part artist, part problem-solver. I like work that needs both a good eye and a working
+                        prototype — and I'm using every semester to get better at both.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+                    <figure class="about-figure reveal">
+                        <div class="media" data-media>
+                            <img src="assets/graphics/desk.svg"
+                                 alt="Illustration of a creative student workspace with a monitor, drawing tablet, plant, and coffee"
+                                 width="1000" height="800" loading="lazy" data-edit-img="desk">
+                        </div>
+                        <figcaption data-edit="about-caption">My ideal setup: one screen for references, one for making things, and a cup that never stays full.</figcaption>
+                    </figure>
+
+                    <div class="about-body reveal" style="--d:.08s">
+                        <p data-edit="about-p1">
+                            I'm Jovelyn, a second-year BS Entertainment and Multimedia Computing student at the
+                            State University of Northern Negros (SUNN). I'm most at home somewhere between a
+                            sketchbook and a code editor — sketching characters, blocking out levels, and figuring
+                            out how to make an idea actually work on screen.
+                        </p>
+                        <p data-edit="about-p2">
+                            What I enjoy most is the moment a rough concept becomes something someone can play,
+                            click, or watch. Right now I'm building my fundamentals in 2D art, interface design,
+                            and game prototyping, and learning to document my process so my work is easier to
+                            improve and share.
+                        </p>
+
+                        <dl class="facts">
+                            <div>
+                                <dt>Year level</dt>
+                                <dd data-edit="fact-year">2nd Year</dd>
+                            </div>
+                            <div>
+                                <dt>Program</dt>
+                                <dd data-edit="fact-program">BS Entertainment and Multimedia Computing</dd>
+                            </div>
+                            <div>
+                                <dt>University</dt>
+                                <dd data-edit="fact-school">State University of Northern Negros (SUNN)</dd>
+                            </div>
+                            <div>
+                                <dt>Focus</dt>
+                                <dd data-edit="fact-focus">Game art &amp; interactive media</dd>
+                            </div>
+                            <div>
+                                <dt>Based in</dt>
+                                <dd data-edit="fact-location">Negros Occidental, Philippines</dd>
+                            </div>
+                            <div>
+                                <dt>Goal</dt>
+                                <dd data-edit="fact-goal">Game artist / UI designer</dd>
+                            </div>
+                        </dl>
+
+                        <div class="now-card">
+                            <p class="now-label">Currently learning</p>
+                            <ul class="chips">
+                                <li data-edit="learning-1">2D animation basics</li>
+                                <li data-edit="learning-2">Unity prototyping</li>
+                                <li data-edit="learning-3">UI/UX fundamentals</li>
+                                <li data-edit="learning-4">Git &amp; GitHub</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ SKILLS ============ -->
+        <section class="section" id="skills">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <p class="eyebrow">02 — Skills &amp; tools</p>
+                    <h2>Skills I'm building, <span class="grad">one project at a time.</span></h2>
+                    <p class="lead">
+                        Honest, self-assessed levels for a second-year student. Everything here is something I
+                        have used in class, in a personal project, or in practice work.
+                    </p>
+                </div>
+
+                <div class="skill-grid">
+                    <article class="panel reveal">
+                        <header class="panel-head">
+                            <span class="panel-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+                            </span>
+                            <div>
+                                <h3>Creative</h3>
+                                <p>Visual and narrative work</p>
+                            </div>
+                        </header>
+                        <ul class="skill-list">
+                            <li>
+                                <span class="skill-name" data-edit="skill-c1">Digital illustration</span>
+                                <span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+                                <span class="level">Comfortable</span>
+                            </li>
+                            <li>
+                                <span class="skill-name" data-edit="skill-c2">Character &amp; UI design</span>
+                                <span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+                                <span class="level">Learning</span>
+                            </li>
+                            <li>
+                                <span class="skill-name" data-edit="skill-c3">Storyboarding</span>
+                                <span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+                                <span class="level">Learning</span>
+                            </li>
+                            <li>
+                                <span class="skill-name" data-edit="skill-c4">2D animation</span>
+                                <span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></span>
+                                <span class="level">Exploring</span>
+                            </li>
+                            <li>
+                                <span class="skill-name" data-edit="skill-c5">Graphic layout</span>
+                                <span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+                                <span class="level">Comfortable</span>
+                            </li>
+                        </ul>
+                    </article>
+
+                    <article class="panel reveal" style="--d:.08s">
+                        <header class="panel-head">
+                            <span class="panel-icon panel-icon-cyan" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                            </span>
+                            <div>
+                                <h3>Technical</h3>
+                                <p>Code and production tools</p>
+                            </div>
+                        </header>
+                        <ul class="skill-list">
+                            <li>
+                                <span class="skill-name" data-edit="skill-t1">HTML &amp; CSS</span>
+                                <span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+                                <span class="level">Comfortable</span>
+                            </li>
+                            <li>
+                                <span class="skill-name" data-edit="skill-t2">JavaScript basics</span>
+                                <span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+                                <span class="level">Learning</span>
+                            </li>
+                            <li>
+                                <span class="skill-name" data-edit="skill-t3">Game prototyping</span>
+                                <span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+                                <span class="level">Learning</span>
+                            </li>
+                            <li>
+                                <span class="skill-name" data-edit="skill-t4">Git &amp; GitHub</span>
+                                <span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span>
+                                <span class="level">Learning</span>
+                            </li>
+                            <li>
+                                <span class="skill-name" data-edit="skill-t5">Figma &amp; prototyping</span>
+                                <span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span>
+                                <span class="level">Comfortable</span>
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+
+                <div class="tools reveal">
+                    <p class="tools-label">Tools in my toolkit</p>
+                    <ul class="chips chips-lg">
+                        <li data-edit="tool-1">Krita</li>
+                        <li data-edit="tool-2">Figma</li>
+                        <li data-edit="tool-3">Canva</li>
+                        <li data-edit="tool-4">Aseprite</li>
+                        <li data-edit="tool-5">Unity</li>
+                        <li data-edit="tool-6">Blender</li>
+                        <li data-edit="tool-7">VS Code</li>
+                        <li data-edit="tool-8">Git &amp; GitHub</li>
+                        <li data-edit="tool-9">Google Workspace</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ PROJECTS ============ -->
+        <section class="section" id="projects">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <p class="eyebrow">03 — Projects</p>
+                    <h2>Things I've <span class="grad">built &amp; broken.</span></h2>
+                    <p class="lead">
+                        Academic and personal projects in progress. Each card lists my role, the tools I used,
+                        the current status, and where to find the work.
+                    </p>
+                </div>
+
+                <div class="project-list">
+                    <article class="project-card reveal">
+                        <div class="project-media media" data-media>
+                            <img src="assets/projects/lumen.svg"
+                                 alt="Screenshot-style illustration of a glowing firefly character in a dark forest level with platforms and light plants"
+                                 width="1200" height="750" loading="lazy" data-edit-img="project-lumen-img">
+                            <span class="badge status-ongoing">Ongoing</span>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-kicker"><span data-edit="p1-cat">Game development</span> · <span data-edit="p1-year">2026</span></p>
+                            <h3 data-edit="p1-title">Lumen — 2D Puzzle Platformer</h3>
+                            <p data-edit="p1-desc">
+                                A short puzzle-platformer prototype about a small firefly restoring light to a
+                                forgotten forest. Built as a team project for our game development course, with a
+                                focus on readable level layout and gentle pacing.
+                            </p>
+                            <dl class="project-meta">
+                                <div>
+                                    <dt>My role</dt>
+                                    <dd data-edit="p1-role">Level blockout, puzzle pacing, UI mockups, and playtest notes</dd>
+                                </div>
+                                <div>
+                                    <dt>Tools</dt>
+                                    <dd data-edit="p1-tools">Unity · Aseprite · C#</dd>
+                                </div>
+                                <div>
+                                    <dt>Status</dt>
+                                    <dd data-edit="p1-status">Ongoing — level 3 in progress</dd>
+                                </div>
+                            </dl>
+                            <a class="text-link" href="https://github.com/" target="_blank" rel="noopener" data-edit-link="p1-link">Project page <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-media media" data-media>
+                            <img src="assets/projects/campus-companion.svg"
+                                 alt="Mockup of a dark-themed student productivity dashboard with a sidebar, deadline cards, and a calendar"
+                                 width="1200" height="750" loading="lazy" data-edit-img="project-campus-img">
+                            <span class="badge status-wip">Work in progress</span>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-kicker"><span data-edit="p2-cat">UI/UX · Web app</span> · <span data-edit="p2-year">2026</span></p>
+                            <h3 data-edit="p2-title">Campus Companion — Student Dashboard</h3>
+                            <p data-edit="p2-desc">
+                                A responsive web app concept that helps students keep track of deadlines, org
+                                events, and shared notes. The design work focused on clear hierarchy, accessible
+                                color contrast, and a calm dark interface for late-night study sessions.
+                            </p>
+                            <dl class="project-meta">
+                                <div>
+                                    <dt>My role</dt>
+                                    <dd data-edit="p2-role">UX research, wireframes, visual design, and front-end build</dd>
+                                </div>
+                                <div>
+                                    <dt>Tools</dt>
+                                    <dd data-edit="p2-tools">Figma · HTML · CSS · JavaScript</dd>
+                                </div>
+                                <div>
+                                    <dt>Status</dt>
+                                    <dd data-edit="p2-status">Work in progress — dashboard screens</dd>
+                                </div>
+                            </dl>
+                            <a class="text-link" href="https://github.com/" target="_blank" rel="noopener" data-edit-link="p2-link">Project page <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+
+                    <article class="project-card reveal">
+                        <div class="project-media media" data-media>
+                            <img src="assets/projects/signal-lost.svg"
+                                 alt="Visual novel game screen with a starry sky, a satellite, a dialogue box, and choice buttons"
+                                 width="1200" height="750" loading="lazy" data-edit-img="project-signal-img">
+                            <span class="badge status-concept">Concept project</span>
+                        </div>
+                        <div class="project-body">
+                            <p class="project-kicker"><span data-edit="p3-cat">Narrative design</span> · <span data-edit="p3-year">2025</span></p>
+                            <h3 data-edit="p3-title">Signal Lost — Visual Novel Prototype</h3>
+                            <p data-edit="p3-desc">
+                                A branching sci-fi visual novel about a student who starts receiving messages from
+                                a derelict satellite. The prototype covers the opening scene, two dialogue
+                                branches, and a first pass at the interface and character sprite.
+                            </p>
+                            <dl class="project-meta">
+                                <div>
+                                    <dt>My role</dt>
+                                    <dd data-edit="p3-role">Story, character sprites, interface design, and script layout</dd>
+                                </div>
+                                <div>
+                                    <dt>Tools</dt>
+                                    <dd data-edit="p3-tools">Twine · Krita · Canva</dd>
+                                </div>
+                                <div>
+                                    <dt>Status</dt>
+                                    <dd data-edit="p3-status">Concept — opening chapter prototype</dd>
+                                </div>
+                            </dl>
+                            <a class="text-link" href="https://itch.io/" target="_blank" rel="noopener" data-edit-link="p3-link">Project page <span aria-hidden="true">↗</span></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CREATIVE WORKS ============ -->
+        <section class="section" id="works">
+            <div class="shell">
+                <div class="section-head reveal">
+                    <p class="eyebrow">04 — Creative works &amp; assets</p>
+                    <h2>Small worlds, <span class="grad">made by hand.</span></h2>
+                    <p class="lead">
+                        Original studies, mockups, and assets — each one made to practice a specific skill, from
+                        lighting and color to layout and interface flow.
+                    </p>
+                </div>
+
+                <div class="work-grid">
+                    <article class="work-card reveal">
+                        <div class="work-media media" data-media>
+                            <img src="assets/works/neon-grove.svg"
+                                 alt="Concept art of a moonlit forest with glowing cyan mushrooms and floating fireflies"
+                                 width="1000" height="750" loading="lazy" data-edit-img="work-neon-img">
+                        </div>
+                        <div class="work-body">
+                            <div class="work-top">
+                                <h3 data-edit="w1-title">Neon Grove</h3>
+                                <span class="work-year" data-edit="w1-year">2026</span>
+                            </div>
+                            <p class="work-meta"><span data-edit="w1-type">Environment concept art</span> · <span data-edit="w1-tool">Krita</span></p>
+                            <p class="work-desc" data-edit="w1-desc">
+                                A moody forest lit by bioluminescent plants. Practice piece for light, fog, and
+                                building depth with layered silhouettes.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="work-card reveal" style="--d:.06s">
+                        <div class="work-media media" data-media>
+                            <img src="assets/works/kite-ember.svg"
+                                 alt="Character design sheet showing two contrasting character concepts with color palettes"
+                                 width="1000" height="750" loading="lazy" data-edit-img="work-kite-img">
+                        </div>
+                        <div class="work-body">
+                            <div class="work-top">
+                                <h3 data-edit="w2-title">Kite &amp; Ember</h3>
+                                <span class="work-year" data-edit="w2-year">2025</span>
+                            </div>
+                            <p class="work-meta"><span data-edit="w2-type">Character design sheet</span> · <span data-edit="w2-tool">Krita</span></p>
+                            <p class="work-desc" data-edit="w2-desc">
+                                Two contrasting character concepts for a game idea — one airy and cool, one warm
+                                and stubborn — with palettes and expression notes.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="work-card reveal">
+                        <div class="work-media media" data-media>
+                            <img src="assets/works/studyflow.svg"
+                                 alt="Three mobile app screens for a student focus app displayed on a violet gradient background"
+                                 width="1000" height="750" loading="lazy" data-edit-img="work-study-img">
+                        </div>
+                        <div class="work-body">
+                            <div class="work-top">
+                                <h3 data-edit="w3-title">StudyFlow</h3>
+                                <span class="work-year" data-edit="w3-year">2026</span>
+                            </div>
+                            <p class="work-meta"><span data-edit="w3-type">Mobile UI mockup</span> · <span data-edit="w3-tool">Figma</span></p>
+                            <p class="work-desc" data-edit="w3-desc">
+                                A three-screen productivity concept for students, exploring focus timers, simple
+                                cards, and a bottom navigation that stays out of the way.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="work-card reveal" style="--d:.06s">
+                        <div class="work-media media" data-media>
+                            <img src="assets/works/hudyaka.svg"
+                                 alt="Bold event poster with the words Hudyaka Night in large type, a sunburst, and halftone dots"
+                                 width="1000" height="750" loading="lazy" data-edit-img="work-poster-img">
+                        </div>
+                        <div class="work-body">
+                            <div class="work-top">
+                                <h3 data-edit="w4-title">Hudyaka Night</h3>
+                                <span class="work-year" data-edit="w4-year">2025</span>
+                            </div>
+                            <p class="work-meta"><span data-edit="w4-type">Event poster</span> · <span data-edit="w4-tool">Canva</span></p>
+                            <p class="work-desc" data-edit="w4-desc">
+                                A campus organization poster study using bold typography, halftone texture, and a
+                                deliberately limited palette.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="work-card reveal" style="--d:.12s">
+                        <div class="work-media media" data-media>
+                            <img src="assets/works/little-rover.svg"
+                                 alt="Low-poly 3D render of a small exploration rover on a rocky planet with two moons"
+                                 width="1000" height="750" loading="lazy" data-edit-img="work-rover-img">
+                        </div>
+                        <div class="work-body">
+                            <div class="work-top">
+                                <h3 data-edit="w5-title">Little Rover</h3>
+                                <span class="work-year" data-edit="w5-year">2025</span>
+                            </div>
+                            <p class="work-meta"><span data-edit="w5-type">3D model &amp; render</span> · <span data-edit="w5-tool">Blender</span></p>
+                            <p class="work-desc" data-edit="w5-desc">
+                                A low-poly exploration rover with a stylized worn material, lit by the cool bounce
+                                light of an alien sky.
+                            </p>
+                        </div>
+                    </article>
+
+                    <article class="work-card work-card-wide reveal">
+                        <div class="work-media media" data-media>
+                            <img src="assets/works/last-broadcast.svg"
+                                 alt="Six-panel storyboard sequence showing a radio, a hand reaching for it, static, a silhouette, an empty room, and the radio glowing"
+                                 width="1600" height="600" loading="lazy" data-edit-img="work-story-img">
+                        </div>
+                        <div class="work-body">
+                            <div class="work-top">
+                                <h3 data-edit="w6-title">The Last Broadcast</h3>
+                                <span class="work-year" data-edit="w6-year">2024</span>
+                            </div>
+                            <p class="work-meta"><span data-edit="w6-type">Storyboard sequence</span> · <span data-edit="w6-tool">Krita</span></p>
+                            <p class="work-desc" data-edit="w6-desc">
+                                A six-panel sequence for a short animation about a radio left on after the world
+                                went quiet. An exercise in pacing, framing, and telling a story without dialogue.
+                            </p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT ============ -->
+        <section class="section" id="contact">
+            <div class="shell">
+                <div class="contact-panel reveal">
+                    <div class="contact-copy">
+                        <p class="eyebrow">05 — Contact</p>
+                        <h2>Have a project, a critique, or a <span class="grad">good coffee rec?</span></h2>
+                        <p class="contact-lede">
+                            I'm always happy to talk about games, art, student work, or opportunities to learn.
+                            The fastest way to reach me is email.
+                        </p>
+                        <a class="btn btn-primary" href="mailto:jovelyn.banasing@example.com" data-edit-link="email-link">
+                            Send an email <span aria-hidden="true">↗</span>
+                        </a>
+                        <p class="contact-note"><span data-edit="email-text">jovelyn.banasing@example.com</span></p>
+                    </div>
+
+                    <div class="contact-links">
+                        <a class="contact-card" href="https://github.com/" target="_blank" rel="noopener" data-edit-link="github">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                            </span>
+                            <span class="contact-text"><strong>GitHub</strong><small>Code &amp; repositories</small></span>
+                            <span class="contact-arrow" aria-hidden="true">↗</span>
+                        </a>
+
+                        <a class="contact-card" href="https://www.artstation.com/" target="_blank" rel="noopener" data-edit-link="artstation">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-12 4 8"/><path d="M8 17h13"/><path d="M14 17l4-8 4 8"/></svg>
+                            </span>
+                            <span class="contact-text"><strong>ArtStation</strong><small>Illustration gallery</small></span>
+                            <span class="contact-arrow" aria-hidden="true">↗</span>
+                        </a>
+
+                        <a class="contact-card" href="https://itch.io/" target="_blank" rel="noopener" data-edit-link="itch">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="11" rx="4"/><path d="M7 11v4M5 13h4"/><circle cx="16" cy="12" r="1"/><circle cx="18.5" cy="14.5" r="1"/></svg>
+                            </span>
+                            <span class="contact-text"><strong>itch.io</strong><small>Games &amp; prototypes</small></span>
+                            <span class="contact-arrow" aria-hidden="true">↗</span>
+                        </a>
+
+                        <a class="contact-card" href="https://www.linkedin.com/" target="_blank" rel="noopener" data-edit-link="linkedin">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4V9h4v2a6 6 0 0 1 2-3Z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                            </span>
+                            <span class="contact-text"><strong>LinkedIn</strong><small>Professional profile</small></span>
+                            <span class="contact-arrow" aria-hidden="true">↗</span>
+                        </a>
+
+                        <a class="contact-card" href="https://www.youtube.com/" target="_blank" rel="noopener" data-edit-link="youtube">
+                            <span class="contact-icon" aria-hidden="true">
+                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3V9Z"/></svg>
+                            </span>
+                            <span class="contact-text"><strong>YouTube</strong><small>Devlogs &amp; demos</small></span>
+                            <span class="contact-arrow" aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="shell footer-inner">
+            <div class="footer-brand">
+                <span class="brand-mark" aria-hidden="true">JB</span>
+                <div>
+                    <p class="footer-name">Jovelyn Banasing</p>
+                    <p class="footer-role">BSEMC Student · SUNN</p>
+                </div>
+            </div>
+            <p class="footer-meta">
+                Designed and built with HTML, CSS, and a small JavaScript edit layer.
+                Typefaces: Sora &amp; Inter via Google Fonts (SIL Open Font License).
+                Character and artwork illustrations are original SVG graphics.
+            </p>
+            <div class="footer-right">
+                <p>© <span id="year">2026</span> Jovelyn Banasing</p>
+                <a href="#home">Back to top ↑</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating edit toolbar (only visible while editing) -->
+    <div class="edit-toolbar" id="editToolbar" hidden>
+        <p class="edit-status">
+            <span class="edit-dot" aria-hidden="true"></span>
+            <span id="editStatusText">Edit mode — sample content loaded</span>
+        </p>
+        <div class="edit-actions">
+            <button type="button" class="ebtn" data-action="export" title="Download an index.html with your edits baked in">Download HTML</button>
+            <button type="button" class="ebtn" data-action="reset" title="Remove all saved edits in this browser">Reset</button>
+            <button type="button" class="ebtn ebtn-primary" data-action="done">Done</button>
+        </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <input type="file" id="imagePicker" accept="image/*" hidden>
+
+    <script src="script.js" defer></script>
+</body>
+</html>

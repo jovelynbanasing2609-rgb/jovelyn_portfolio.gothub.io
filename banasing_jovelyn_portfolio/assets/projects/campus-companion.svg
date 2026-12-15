@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-labelledby="ccTitle ccDesc">
+    <title id="ccTitle">Campus Companion dashboard mockup</title>
+    <desc id="ccDesc">A dark-themed student dashboard interface with a sidebar, a greeting, deadline and progress cards, a course list, and an upcoming schedule.</desc>
+
+    <defs>
+        <linearGradient id="ccBg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0b1020"/>
+            <stop offset="0.5" stop-color="#0d1226"/>
+            <stop offset="1" stop-color="#080c18"/>
+        </linearGradient>
+        <radialGradient id="ccGlowA" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.45"/>
+            <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="ccGlowB" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#22d3ee" stop-opacity="0.3"/>
+            <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="ccDeadline" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#6d4bc0"/>
+            <stop offset="1" stop-color="#3b2a78"/>
+        </linearGradient>
+        <linearGradient id="ccAccent" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0" stop-color="#a78bfa"/>
+            <stop offset="1" stop-color="#67e8f9"/>
+        </linearGradient>
+        <pattern id="ccGrid" width="48" height="48" patternUnits="userSpaceOnUse">
+            <path d="M48 0 H0 V48" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+        </pattern>
+        <clipPath id="ccClip">
+            <rect x="70" y="56" width="1060" height="644" rx="20"/>
+        </clipPath>
+    </defs>
+
+    <!-- Backdrop -->
+    <rect width="1200" height="750" fill="url(#ccBg)"/>
+    <rect width="1200" height="750" fill="url(#ccGrid)"/>
+    <circle cx="1050" cy="120" r="300" fill="url(#ccGlowA)"/>
+    <circle cx="150" cy="670" r="280" fill="url(#ccGlowB)"/>
+    <rect x="70" y="64" width="1060" height="644" rx="20" fill="#000000" opacity="0.45"/>
+
+    <!-- App window -->
+    <g clip-path="url(#ccClip)">
+        <rect x="70" y="56" width="1060" height="644" fill="#0a101f"/>
+
+        <!-- Title bar -->
+        <rect x="70" y="56" width="1060" height="48" fill="#0c1425"/>
+        <circle cx="98" cy="80" r="5" fill="#f472b6"/>
+        <circle cx="116" cy="80" r="5" fill="#fcd34d"/>
+        <circle cx="134" cy="80" r="5" fill="#6ee7b7"/>
+        <rect x="452" y="68" width="296" height="24" rx="12" fill="#080d18" stroke="#1e2a44"/>
+        <rect x="466" y="76" width="10" height="8" rx="2" fill="none" stroke="#4b5a7a" stroke-width="1.5"/>
+        <text x="484" y="84" fill="#7f8da8" font-family="Inter, Segoe UI, sans-serif" font-size="10">campus-companion.app/dashboard</text>
+
+        <!-- Sidebar -->
+        <rect x="70" y="104" width="220" height="596" fill="#0b1222" stroke="#1a2438"/>
+        <g>
+            <rect x="94" y="128" width="34" height="34" rx="10" fill="url(#ccAccent)"/>
+            <text x="111" y="151" text-anchor="middle" fill="#08101d" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="700">CC</text>
+            <text x="140" y="143" fill="#eef2fb" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">Campus</text>
+            <text x="140" y="158" fill="#eef2fb" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">Companion</text>
+        </g>
+
+        <g font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="500">
+            <rect x="88" y="196" width="184" height="38" rx="10" fill="#a78bfa" fill-opacity="0.14"/>
+            <rect x="100" y="207" width="16" height="16" rx="4" fill="none" stroke="#c4b5fd" stroke-width="1.6"/>
+            <rect x="104" y="211" width="8" height="8" rx="2" fill="#c4b5fd"/>
+            <text x="128" y="220" fill="#e6eaf6">Dashboard</text>
+
+            <rect x="100" y="251" width="16" height="16" rx="4" fill="none" stroke="#6d7995" stroke-width="1.6"/>
+            <path d="M104 255 h8 M104 259 h8 M104 263 h5" stroke="#6d7995" stroke-width="1.4" stroke-linecap="round"/>
+            <text x="128" y="264" fill="#8d99b3">Deadlines</text>
+
+            <rect x="100" y="295" width="16" height="16" rx="4" fill="none" stroke="#6d7995" stroke-width="1.6"/>
+            <path d="M100 300 h16 M104 296 v3 M112 296 v3" stroke="#6d7995" stroke-width="1.4" stroke-linecap="round"/>
+            <text x="128" y="308" fill="#8d99b3">Calendar</text>
+
+            <rect x="100" y="339" width="16" height="16" rx="4" fill="none" stroke="#6d7995" stroke-width="1.6"/>
+            <path d="M103 343 h10 M103 347 h7 M103 351 h9" stroke="#6d7995" stroke-width="1.4" stroke-linecap="round"/>
+            <text x="128" y="352" fill="#8d99b3">Notes</text>
+
+            <rect x="100" y="383" width="16" height="16" rx="4" fill="none" stroke="#6d7995" stroke-width="1.6"/>
+            <circle cx="105" cy="388" r="2.4" fill="#6d7995"/>
+            <circle cx="112" cy="388" r="2.4" fill="#6d7995"/>
+            <circle cx="105" cy="395" r="2.4" fill="#6d7995"/>
+            <circle cx="112" cy="395" r="2.4" fill="#6d7995"/>
+            <text x="128" y="396" fill="#8d99b3">Organizations</text>
+        </g>
+
+        <rect x="94" y="440" width="172" height="1" fill="#1a2438"/>
+        <text x="98" y="468" fill="#5f6b84" font-family="Inter, Segoe UI, sans-serif" font-size="9" letter-spacing="1.6">FOCUS MODE</text>
+        <rect x="88" y="482" width="184" height="76" rx="12" fill="#0e1729" stroke="#1e2a44"/>
+        <text x="104" y="506" fill="#c4b5fd" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600">01:24:36</text>
+        <text x="104" y="524" fill="#6d7995" font-family="Inter, Segoe UI, sans-serif" font-size="9">remaining in this session</text>
+        <rect x="104" y="534" width="152" height="6" rx="3" fill="#1b2740"/>
+        <rect x="104" y="534" width="98" height="6" rx="3" fill="url(#ccAccent)"/>
+
+        <g>
+            <circle cx="110" cy="604" r="16" fill="#2a2144"/>
+            <text x="110" y="609" text-anchor="middle" fill="#d8ccff" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600">JB</text>
+            <text x="136" y="602" fill="#d6deee" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600">Jovelyn B.</text>
+            <text x="136" y="616" fill="#5f6b84" font-family="Inter, Segoe UI, sans-serif" font-size="8.5">BSEMC · 2nd Year</text>
+        </g>
+        <g stroke="#5f6b84" stroke-width="1.4" stroke-linecap="round">
+            <path d="M258 598 h10 M263 603 v6 M260 609 h6"/>
+        </g>
+
+        <!-- Main header -->
+        <g>
+            <text x="318" y="144" fill="#f1f4fb" font-family="Inter, Segoe UI, sans-serif" font-size="22" font-weight="600">Good evening, Jovelyn</text>
+            <text x="318" y="165" fill="#7d8aa5" font-family="Inter, Segoe UI, sans-serif" font-size="10.5">Wednesday, December 16 · 3 tasks due this week</text>
+
+            <rect x="866" y="126" width="152" height="32" rx="16" fill="#0e1729" stroke="#1e2a44"/>
+            <circle cx="884" cy="142" r="5" fill="none" stroke="#6d7995" stroke-width="1.5"/>
+            <path d="M888 146 l4 4" stroke="#6d7995" stroke-width="1.5" stroke-linecap="round"/>
+            <text x="898" y="146" fill="#5f6b84" font-family="Inter, Segoe UI, sans-serif" font-size="9.5">Search anything…</text>
+
+            <rect x="1030" y="126" width="32" height="32" rx="10" fill="#0e1729" stroke="#1e2a44"/>
+            <path d="M1040 141 a6 6 0 0 1 12 0 v4 l2 3 h-16 l2 -3 Z" fill="none" stroke="#8d99b3" stroke-width="1.4" stroke-linejoin="round"/>
+            <circle cx="1046" cy="151" r="1.5" fill="#8d99b3"/>
+
+            <circle cx="1092" cy="142" r="16" fill="#2a2144"/>
+            <text x="1092" y="147" text-anchor="middle" fill="#d8ccff" font-family="Inter, Segoe UI, sans-serif" font-size="10" font-weight="600">JB</text>
+        </g>
+
+        <!-- Cards -->
+        <g>
+            <!-- Deadline card -->
+            <rect x="318" y="192" width="252" height="158" rx="16" fill="url(#ccDeadline)" stroke="#a78bfa" stroke-opacity="0.35"/>
+            <circle cx="536" cy="220" r="52" fill="#ffffff" opacity="0.07"/>
+            <text x="338" y="220" fill="#d8ccff" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4">NEXT DEADLINE</text>
+            <text x="338" y="256" fill="#ffffff" font-family="Inter, Segoe UI, sans-serif" font-size="24" font-weight="600">3 days left</text>
+            <text x="338" y="278" fill="#cbbdf2" font-family="Inter, Segoe UI, sans-serif" font-size="10.5">Game Design Document</text>
+            <text x="338" y="294" fill="#a794d8" font-family="Inter, Segoe UI, sans-serif" font-size="9">GAME 201 · Team Lumen</text>
+            <rect x="338" y="312" width="212" height="7" rx="3.5" fill="#241a45"/>
+            <rect x="338" y="312" width="148" height="7" rx="3.5" fill="#67e8f9"/>
+            <text x="338" y="338" fill="#cbbdf2" font-family="Inter, Segoe UI, sans-serif" font-size="8.5">70% complete</text>
+            <text x="536" y="338" text-anchor="end" fill="#e9e2ff" font-family="Inter, Segoe UI, sans-serif" font-size="8.5">Due Fri</text>
+
+            <!-- Progress card -->
+            <rect x="584" y="192" width="252" height="158" rx="16" fill="#0e1729" stroke="#1e2a44"/>
+            <text x="604" y="220" fill="#7d8aa5" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4">PROGRESS THIS WEEK</text>
+            <text x="604" y="252" fill="#f1f4fb" font-family="Inter, Segoe UI, sans-serif" font-size="26" font-weight="600">68%</text>
+            <rect x="660" y="236" width="46" height="20" rx="10" fill="#6ee7b7" fill-opacity="0.12"/>
+            <text x="683" y="250" text-anchor="middle" fill="#6ee7b7" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="600">+12%</text>
+            <g fill="#2a3654">
+                <rect x="604" y="278" width="16" height="46" rx="5"/>
+                <rect x="630" y="292" width="16" height="32" rx="5"/>
+                <rect x="656" y="270" width="16" height="54" rx="5"/>
+                <rect x="682" y="284" width="16" height="40" rx="5"/>
+                <rect x="708" y="262" width="16" height="62" rx="5"/>
+                <rect x="734" y="276" width="16" height="48" rx="5"/>
+                <rect x="760" y="250" width="16" height="74" rx="5"/>
+            </g>
+            <g fill="url(#ccAccent)">
+                <rect x="604" y="306" width="16" height="18" rx="5"/>
+                <rect x="630" y="300" width="16" height="24" rx="5"/>
+                <rect x="656" y="292" width="16" height="32" rx="5"/>
+                <rect x="682" y="296" width="16" height="28" rx="5"/>
+                <rect x="708" y="282" width="16" height="42" rx="5"/>
+                <rect x="734" y="288" width="16" height="36" rx="5"/>
+                <rect x="760" y="270" width="16" height="54" rx="5"/>
+            </g>
+
+            <!-- Today card -->
+            <rect x="850" y="192" width="252" height="158" rx="16" fill="#0e1729" stroke="#1e2a44"/>
+            <text x="870" y="220" fill="#7d8aa5" font-family="Inter, Segoe UI, sans-serif" font-size="9" font-weight="600" letter-spacing="1.4">TODAY</text>
+            <g font-family="Inter, Segoe UI, sans-serif" font-size="9.5">
+                <circle cx="876" cy="243" r="4" fill="#a78bfa"/>
+                <text x="890" y="247" fill="#d6deee">Animation class</text>
+                <text x="1078" y="247" text-anchor="end" fill="#5f6b84">9:00</text>
+                <rect x="870" y="258" width="212" height="1" fill="#1a2438"/>
+
+                <circle cx="876" cy="276" r="4" fill="#67e8f9"/>
+                <text x="890" y="280" fill="#d6deee">Team stand-up</text>
+                <text x="1078" y="280" text-anchor="end" fill="#5f6b84">13:30</text>
+                <rect x="870" y="291" width="212" height="1" fill="#1a2438"/>
+
+                <circle cx="876" cy="309" r="4" fill="#fcd34d"/>
+                <text x="890" y="313" fill="#d6deee">UI review</text>
+                <text x="1078" y="313" text-anchor="end" fill="#5f6b84">16:00</text>
+            </g>
+            <rect x="870" y="326" width="212" height="6" rx="3" fill="#1b2740"/>
+            <rect x="870" y="326" width="130" height="6" rx="3" fill="#6ee7b7"/>
+        </g>
+
+        <!-- Courses panel -->
+        <g>
+            <rect x="318" y="376" width="518" height="292" rx="16" fill="#0e1729" stroke="#1e2a44"/>
+            <text x="340" y="406" fill="#eef2fb" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">Your courses</text>
+            <text x="662" y="406" text-anchor="end" fill="#67e8f9" font-family="Inter, Segoe UI, sans-serif" font-size="9.5">View all</text>
+
+            <g font-family="Inter, Segoe UI, sans-serif">
+                <rect x="338" y="424" width="478" height="62" rx="12" fill="#0b1322" stroke="#1a2438"/>
+                <rect x="350" y="437" width="36" height="36" rx="10" fill="#a78bfa" fill-opacity="0.14"/>
+                <path d="M360 455 l8 -9 8 9" fill="none" stroke="#c4b5fd" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="400" y="451" fill="#dbe3f2" font-size="10.5" font-weight="600">Game Design &amp; Development</text>
+                <text x="400" y="467" fill="#6d7995" font-size="8.5">GAME 201 · Prof. Reyes</text>
+                <rect x="678" y="448" width="120" height="6" rx="3" fill="#1b2740"/>
+                <rect x="678" y="448" width="84" height="6" rx="3" fill="#a78bfa"/>
+                <text x="808" y="456" text-anchor="end" fill="#9aa6c0" font-size="8.5">70%</text>
+
+                <rect x="338" y="496" width="478" height="62" rx="12" fill="#0b1322" stroke="#1a2438"/>
+                <rect x="350" y="509" width="36" height="36" rx="10" fill="#67e8f9" fill-opacity="0.1"/>
+                <circle cx="368" cy="527" r="8" fill="none" stroke="#67e8f9" stroke-width="1.8"/>
+                <path d="M368 519 v8 l5 3" fill="none" stroke="#67e8f9" stroke-width="1.6" stroke-linecap="round"/>
+                <text x="400" y="523" fill="#dbe3f2" font-size="10.5" font-weight="600">Multimedia Animation</text>
+                <text x="400" y="539" fill="#6d7995" font-size="8.5">ANIM 102 · Ms. Cordero</text>
+                <rect x="678" y="520" width="120" height="6" rx="3" fill="#1b2740"/>
+                <rect x="678" y="520" width="96" height="6" rx="3" fill="#67e8f9"/>
+                <text x="808" y="528" text-anchor="end" fill="#9aa6c0" font-size="8.5">80%</text>
+
+                <rect x="338" y="568" width="478" height="62" rx="12" fill="#0b1322" stroke="#1a2438"/>
+                <rect x="350" y="581" width="36" height="36" rx="10" fill="#f472b6" fill-opacity="0.12"/>
+                <path d="M360 593 l8 8 8 -8 M368 601 v-14" fill="none" stroke="#f9a8d4" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                <text x="400" y="595" fill="#dbe3f2" font-size="10.5" font-weight="600">Interactive Media</text>
+                <text x="400" y="611" fill="#6d7995" font-size="8.5">EMC 104 · Sir Dela Cruz</text>
+                <rect x="678" y="592" width="120" height="6" rx="3" fill="#1b2740"/>
+                <rect x="678" y="592" width="56" height="6" rx="3" fill="#f9a8d4"/>
+                <text x="808" y="600" text-anchor="end" fill="#9aa6c0" font-size="8.5">45%</text>
+            </g>
+        </g>
+
+        <!-- Upcoming panel -->
+        <g>
+            <rect x="850" y="376" width="252" height="292" rx="16" fill="#0e1729" stroke="#1e2a44"/>
+            <text x="870" y="406" fill="#eef2fb" font-family="Inter, Segoe UI, sans-serif" font-size="13" font-weight="600">Upcoming</text>
+            <text x="1080" y="406" text-anchor="end" fill="#5f6b84" font-family="Inter, Segoe UI, sans-serif" font-size="9.5">This week</text>
+
+            <g font-family="Inter, Segoe UI, sans-serif">
+                <rect x="870" y="424" width="212" height="58" rx="10" fill="#a78bfa" fill-opacity="0.09" stroke="#a78bfa" stroke-opacity="0.25"/>
+                <text x="882" y="442" fill="#c4b5fd" font-size="8" font-weight="600" letter-spacing="1">THU · 18</text>
+                <text x="882" y="457" fill="#e4e9f4" font-size="10" font-weight="600">Pitch deck due</text>
+                <text x="882" y="471" fill="#6d7995" font-size="8">Game Design · 11:59 PM</text>
+
+                <text x="870" y="505" fill="#67e8f9" font-size="8" font-weight="600" letter-spacing="1">FRI · 19</text>
+                <text x="870" y="521" fill="#dbe3f2" font-size="10" font-weight="600">Animation exercise 4</text>
+                <text x="870" y="535" fill="#6d7995" font-size="8">Multimedia Animation</text>
+                <rect x="870" y="544" width="212" height="1" fill="#1a2438"/>
+
+                <text x="870" y="564" fill="#fcd34d" font-size="8" font-weight="600" letter-spacing="1">SAT · 20</text>
+                <text x="870" y="580" fill="#dbe3f2" font-size="10" font-weight="600">Org outreach event</text>
+                <text x="870" y="594" fill="#6d7995" font-size="8">CCIS Student Council</text>
+                <rect x="870" y="603" width="212" height="1" fill="#1a2438"/>
+
+                <text x="870" y="623" fill="#6ee7b7" font-size="8" font-weight="600" letter-spacing="1">MON · 22</text>
+                <text x="870" y="639" fill="#dbe3f2" font-size="10" font-weight="600">Portfolio check-in</text>
+                <text x="870" y="653" fill="#6d7995" font-size="8">EMC 104 · with Sir Dela Cruz</text>
+            </g>
+        </g>
+
+        <!-- Window border -->
+        <rect x="70" y="56" width="1060" height="644" rx="20" fill="none" stroke="#2a3654"/>
+        <rect x="70" y="104" width="1060" height="1" fill="#1a2438"/>
+    </g>
+
+    <!-- Small UI accents outside the window -->
+    <g opacity="0.8">
+        <rect x="52" y="186" width="8" height="8" rx="2" fill="#a78bfa"/>
+        <rect x="1140" y="512" width="8" height="8" rx="2" fill="#67e8f9"/>
+        <path d="M56 560 l4 11 11 4 -11 4 -4 11 -4 -11 -11 -4 11 -4 Z" fill="#f9a8d4" opacity="0.7"/>
+    </g>
+</svg>

@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 800" role="img" aria-labelledby="deskTitle deskDesc">
+    <title id="deskTitle">Creative student workspace</title>
+    <desc id="deskDesc">A cozy night-time desk setup with a monitor showing digital artwork, a drawing tablet, a keyboard, a plant, a coffee mug, and a window looking out at the stars.</desc>
+
+    <defs>
+        <linearGradient id="dkWall" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#0d1428"/>
+            <stop offset="1" stop-color="#090d1c"/>
+        </linearGradient>
+        <linearGradient id="dkSky" x1="0" y1="0" x2="0.7" y2="1">
+            <stop offset="0" stop-color="#081426"/>
+            <stop offset="0.6" stop-color="#0c1d3c"/>
+            <stop offset="1" stop-color="#132a52"/>
+        </linearGradient>
+        <linearGradient id="dkScreen" x1="0" y1="0" x2="0.8" y2="1">
+            <stop offset="0" stop-color="#3b2a78"/>
+            <stop offset="0.45" stop-color="#6d4bb8"/>
+            <stop offset="1" stop-color="#1e7f9e"/>
+        </linearGradient>
+        <linearGradient id="dkDesk" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#223052"/>
+            <stop offset="1" stop-color="#151d35"/>
+        </linearGradient>
+        <linearGradient id="dkFront" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#111a30"/>
+            <stop offset="1" stop-color="#0b101f"/>
+        </linearGradient>
+        <radialGradient id="dkGlowCyan" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#22d3ee" stop-opacity="0.45"/>
+            <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="dkGlowViolet" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.5"/>
+            <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+        </radialGradient>
+        <linearGradient id="dkFrameArt" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#f9a8d4"/>
+            <stop offset="0.5" stop-color="#a78bfa"/>
+            <stop offset="1" stop-color="#67e8f9"/>
+        </linearGradient>
+        <linearGradient id="dkMountain" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1b2b56"/>
+            <stop offset="1" stop-color="#0c1730"/>
+        </linearGradient>
+        <pattern id="dkScan" width="4" height="4" patternUnits="userSpaceOnUse">
+            <rect width="4" height="2" fill="#ffffff" opacity="0.035"/>
+        </pattern>
+    </defs>
+
+    <!-- Room -->
+    <rect width="1000" height="800" fill="url(#dkWall)"/>
+    <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+        <path d="M0 80 H1000"/>
+        <path d="M0 180 H1000"/>
+        <path d="M0 280 H1000"/>
+    </g>
+    <circle cx="480" cy="400" r="330" fill="url(#dkGlowViolet)"/>
+    <circle cx="760" cy="620" r="260" fill="url(#dkGlowCyan)"/>
+
+    <!-- Window -->
+    <g>
+        <rect x="628" y="92" width="288" height="306" rx="20" fill="#26324f"/>
+        <rect x="638" y="102" width="268" height="286" rx="13" fill="url(#dkSky)"/>
+        <circle cx="852" cy="162" r="27" fill="#f4f6ff"/>
+        <circle cx="842" cy="154" r="6" fill="#d9dff5" opacity="0.6"/>
+        <circle cx="860" cy="172" r="4" fill="#d9dff5" opacity="0.5"/>
+        <g fill="#ffffff">
+            <circle cx="684" cy="148" r="2" opacity="0.8"/>
+            <circle cx="722" cy="124" r="1.4" opacity="0.6"/>
+            <circle cx="760" cy="186" r="1.8" opacity="0.7"/>
+            <circle cx="804" cy="130" r="1.3" opacity="0.5"/>
+            <circle cx="882" cy="222" r="1.6" opacity="0.7"/>
+            <circle cx="700" cy="216" r="1.2" opacity="0.45"/>
+            <circle cx="862" cy="118" r="1.1" opacity="0.5"/>
+        </g>
+        <path d="M638 330 L700 300 L742 318 L800 288 L852 312 L906 288 V374 H638 Z" fill="#0a1428"/>
+        <g fill="#132444">
+            <rect x="652" y="336" width="28" height="38"/>
+            <rect x="688" y="330" width="20" height="44"/>
+            <rect x="718" y="342" width="34" height="32"/>
+            <rect x="764" y="328" width="18" height="46"/>
+            <rect x="792" y="340" width="42" height="34"/>
+            <rect x="846" y="332" width="24" height="42"/>
+            <rect x="878" y="346" width="28" height="28"/>
+        </g>
+        <g fill="#fcd34d" opacity="0.8">
+            <rect x="660" y="346" width="4" height="5"/>
+            <rect x="670" y="356" width="4" height="5"/>
+            <rect x="728" y="352" width="4" height="5"/>
+            <rect x="738" y="364" width="4" height="5"/>
+            <rect x="800" y="348" width="4" height="5"/>
+            <rect x="810" y="360" width="4" height="5"/>
+            <rect x="854" y="344" width="4" height="5"/>
+        </g>
+        <rect x="762" y="102" width="9" height="286" fill="#26324f"/>
+        <rect x="638" y="240" width="268" height="9" fill="#26324f"/>
+        <rect x="628" y="392" width="288" height="10" rx="5" fill="#2e3b5c"/>
+    </g>
+
+    <!-- Wall frames -->
+    <g>
+        <rect x="82" y="120" width="126" height="158" rx="10" fill="#1a2440" stroke="#35425f" stroke-width="5"/>
+        <rect x="94" y="132" width="102" height="134" rx="5" fill="url(#dkFrameArt)"/>
+        <circle cx="152" cy="176" r="23" fill="#0b1020" opacity="0.75"/>
+        <circle cx="145" cy="169" r="17" fill="#f9a8d4"/>
+        <g stroke="#0b1020" stroke-width="4" opacity="0.55" stroke-linecap="round">
+            <path d="M104 220 H180"/>
+            <path d="M104 232 H160"/>
+            <path d="M104 244 H172"/>
+        </g>
+    </g>
+
+    <!-- Shelf with books -->
+    <g>
+        <rect x="72" y="322" width="156" height="9" rx="4" fill="#2b3552"/>
+        <rect x="88" y="270" width="17" height="52" rx="3" fill="#8b5cf6"/>
+        <rect x="109" y="278" width="14" height="44" rx="3" fill="#f472b6"/>
+        <rect x="127" y="264" width="19" height="58" rx="3" fill="#22d3ee"/>
+        <rect x="150" y="282" width="13" height="40" rx="3" fill="#fcd34d"/>
+        <rect x="167" y="274" width="16" height="48" rx="3" fill="#6ee7b7"/>
+        <path d="M197 322 l12 -26 12 26 Z" fill="#a78bfa" opacity="0.8"/>
+    </g>
+
+    <!-- Desk -->
+    <rect x="40" y="588" width="920" height="30" rx="15" fill="url(#dkDesk)"/>
+    <path d="M60 592 H940" stroke="#ffffff" stroke-opacity="0.09" stroke-width="2"/>
+    <rect x="40" y="616" width="920" height="184" fill="url(#dkFront)"/>
+    <path d="M70 620 H930" stroke="#67e8f9" stroke-opacity="0.28" stroke-width="2"/>
+    <circle cx="500" cy="600" r="190" fill="url(#dkGlowCyan)" opacity="0.5"/>
+
+    <!-- Monitor -->
+    <g>
+        <ellipse cx="446" cy="580" rx="190" ry="26" fill="#000000" opacity="0.35"/>
+        <path d="M430 506 H462 V524 H430 Z" fill="#1a2340"/>
+        <rect x="386" y="520" width="120" height="14" rx="7" fill="#253155"/>
+        <rect x="214" y="196" width="464" height="314" rx="18" fill="#1a2340" stroke="#303d63" stroke-width="5"/>
+        <rect x="228" y="210" width="436" height="272" rx="9" fill="url(#dkScreen)"/>
+
+        <!-- Artwork on screen -->
+        <g>
+            <circle cx="446" cy="330" r="82" fill="#fef3c7" opacity="0.14"/>
+            <circle cx="514" cy="292" r="40" fill="#fde68a"/>
+            <circle cx="522" cy="282" r="34" fill="#67e8f9" opacity="0.25"/>
+            <path d="M228 430 L318 332 L380 398 L442 314 L516 404 L574 350 L664 432 V482 H228 Z" fill="url(#dkMountain)"/>
+            <path d="M228 446 L306 396 L366 440 L430 388 L494 448 L558 410 L664 462 V482 H228 Z" fill="#0a1226" opacity="0.9"/>
+            <g fill="#67e8f9">
+                <rect x="300" y="270" width="4" height="4" opacity="0.9"/>
+                <rect x="350" y="246" width="3" height="3" opacity="0.6"/>
+                <rect x="400" y="268" width="3" height="3" opacity="0.75"/>
+                <rect x="580" y="256" width="4" height="4" opacity="0.8"/>
+                <rect x="610" y="300" width="3" height="3" opacity="0.55"/>
+            </g>
+            <path d="M292 358 q10 -18 20 0 q10 18 -10 26 q-20 -8 -10 -26 Z" fill="#f9a8d4" opacity="0.85"/>
+            <rect x="228" y="210" width="436" height="272" fill="url(#dkScan)"/>
+            <g transform="translate(248 228)">
+                <rect width="64" height="20" rx="6" fill="#0b1020" opacity="0.55"/>
+                <circle cx="12" cy="10" r="3" fill="#f472b6"/>
+                <circle cx="24" cy="10" r="3" fill="#fcd34d"/>
+                <circle cx="36" cy="10" r="3" fill="#6ee7b7"/>
+            </g>
+            <g transform="translate(232 454)">
+                <rect width="128" height="20" rx="6" fill="#0b1020" opacity="0.6"/>
+                <rect x="9" y="7" width="46" height="6" rx="3" fill="#a78bfa"/>
+                <rect x="63" y="7" width="28" height="6" rx="3" fill="#67e8f9" opacity="0.7"/>
+                <rect x="97" y="7" width="20" height="6" rx="3" fill="#ffffff" opacity="0.35"/>
+            </g>
+        </g>
+
+        <!-- Monitor details -->
+        <rect x="214" y="196" width="464" height="314" rx="18" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="2"/>
+        <rect x="600" y="472" width="56" height="17" rx="4" fill="#fcd34d" transform="rotate(-5 628 480)"/>
+        <rect x="604" y="478" width="34" height="4" rx="2" fill="#0b1020" opacity="0.45" transform="rotate(-5 621 480)"/>
+        <rect x="236" y="472" width="56" height="17" rx="4" fill="#f9a8d4" transform="rotate(4 264 480)"/>
+        <rect x="242" y="478" width="30" height="4" rx="2" fill="#0b1020" opacity="0.4" transform="rotate(4 257 480)"/>
+    </g>
+
+    <!-- Keyboard and mouse -->
+    <g>
+        <rect x="292" y="548" width="236" height="32" rx="9" fill="#141d33" stroke="#2a3657" stroke-width="2"/>
+        <g fill="#ffffff" opacity="0.22">
+            <rect x="304" y="556" width="16" height="5" rx="2"/>
+            <rect x="326" y="556" width="16" height="5" rx="2"/>
+            <rect x="348" y="556" width="16" height="5" rx="2"/>
+            <rect x="370" y="556" width="16" height="5" rx="2"/>
+            <rect x="392" y="556" width="16" height="5" rx="2"/>
+            <rect x="414" y="556" width="16" height="5" rx="2"/>
+            <rect x="436" y="556" width="16" height="5" rx="2"/>
+            <rect x="458" y="556" width="16" height="5" rx="2"/>
+            <rect x="480" y="556" width="36" height="5" rx="2"/>
+            <rect x="304" y="566" width="24" height="5" rx="2"/>
+            <rect x="334" y="566" width="16" height="5" rx="2"/>
+            <rect x="356" y="566" width="16" height="5" rx="2"/>
+            <rect x="378" y="566" width="16" height="5" rx="2"/>
+            <rect x="400" y="566" width="16" height="5" rx="2"/>
+            <rect x="422" y="566" width="16" height="5" rx="2"/>
+            <rect x="444" y="566" width="16" height="5" rx="2"/>
+            <rect x="466" y="566" width="28" height="5" rx="2"/>
+            <rect x="500" y="566" width="16" height="5" rx="2"/>
+        </g>
+        <ellipse cx="574" cy="572" rx="21" ry="18" fill="#141d33" stroke="#2a3657" stroke-width="2"/>
+        <path d="M574 556 V568" stroke="#67e8f9" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+    </g>
+
+    <!-- Coffee -->
+    <g>
+        <rect x="616" y="532" width="46" height="54" rx="9" fill="#1e2a47"/>
+        <path d="M662 546 h10 a12 12 0 0 1 0 24 h-10" fill="none" stroke="#2d3a5c" stroke-width="7"/>
+        <rect x="616" y="532" width="46" height="10" rx="5" fill="#2d3a5c"/>
+        <path d="M630 518 c-6 -10 6 -14 0 -24" fill="none" stroke="#ffffff" stroke-opacity="0.2" stroke-width="4" stroke-linecap="round"/>
+        <path d="M648 518 c-5 -9 5 -13 0 -22" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="4" stroke-linecap="round"/>
+    </g>
+
+    <!-- Drawing tablet and stylus -->
+    <g>
+        <rect x="700" y="512" width="220" height="78" rx="10" fill="#1a2440" stroke="#33405f" stroke-width="3"/>
+        <rect x="712" y="522" width="196" height="58" rx="6" fill="#0b1122"/>
+        <g stroke="#a78bfa" stroke-width="2.4" fill="none" opacity="0.9" stroke-linecap="round">
+            <circle cx="756" cy="546" r="10"/>
+            <path d="M746 566 q10 -8 20 0"/>
+            <path d="M776 538 h34"/>
+            <path d="M776 548 h24"/>
+            <path d="M776 558 h30"/>
+        </g>
+        <circle cx="810" cy="552" r="15" fill="#22d3ee" opacity="0.16"/>
+        <circle cx="810" cy="552" r="8" fill="#22d3ee" opacity="0.55"/>
+        <g transform="rotate(-24 880 510)">
+            <rect x="846" y="504" width="96" height="12" rx="6" fill="#c4b5fd"/>
+            <rect x="846" y="506" width="22" height="8" rx="4" fill="#0b1020" opacity="0.4"/>
+            <path d="M942 504 l12 6 -12 6 Z" fill="#67e8f9"/>
+        </g>
+    </g>
+
+    <!-- Plant -->
+    <g>
+        <path d="M116 520 C104 474 118 436 148 416 C142 456 136 486 126 520 Z" fill="#15803d"/>
+        <path d="M124 520 C104 484 96 452 106 420 C118 458 128 486 136 520 Z" fill="#22c55e"/>
+        <path d="M132 520 C148 466 178 438 204 434 C188 474 164 500 144 520 Z" fill="#16a34a"/>
+        <path d="M138 520 C166 494 198 486 220 494 C196 516 170 526 146 526 Z" fill="#4ade80" opacity="0.85"/>
+        <path d="M118 512 C96 510 84 500 78 484 C100 488 116 496 126 508 Z" fill="#22c55e"/>
+        <path d="M120 520 H184 L176 586 H128 Z" fill="#b4654a"/>
+        <rect x="116" y="512" width="72" height="16" rx="5" fill="#c97153"/>
+        <path d="M134 548 H170" stroke="#ffffff" stroke-opacity="0.16" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Cable -->
+    <path d="M470 520 C486 558 508 570 540 580 C566 588 590 578 604 560" fill="none" stroke="#0a0e1a" stroke-width="4" opacity="0.7"/>
+
+    <!-- Ambient sparkles -->
+    <g fill="#67e8f9">
+        <rect x="590" y="156" width="4" height="4" opacity="0.7"/>
+        <path d="M574 222 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" opacity="0.6"/>
+    </g>
+    <g fill="#f9a8d4">
+        <path d="M258 128 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 Z" opacity="0.5"/>
+        <circle cx="946" cy="440" r="3.5" opacity="0.4"/>
+    </g>
+</svg>

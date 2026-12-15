@@ -1,0 +1,232 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 750" role="img" aria-labelledby="keTitle keDesc">
+    <title id="keTitle">Kite and Ember character design sheet</title>
+    <desc id="keDesc">Two stylized character busts side by side: Kite with a cool teal palette and Ember with a warm amber palette, each with a short label and color swatches.</desc>
+
+    <defs>
+        <linearGradient id="keCool" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#0b1b31"/>
+            <stop offset="1" stop-color="#081020"/>
+        </linearGradient>
+        <linearGradient id="keWarm" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#24121c"/>
+            <stop offset="1" stop-color="#120a12"/>
+        </linearGradient>
+        <linearGradient id="keSplit" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#67e8f9" stop-opacity="0"/>
+            <stop offset="0.5" stop-color="#a78bfa" stop-opacity="0.6"/>
+            <stop offset="1" stop-color="#fcd34d" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="keKiteJacket" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#1b4a63"/>
+            <stop offset="1" stop-color="#0d2637"/>
+        </linearGradient>
+        <linearGradient id="keEmberJacket" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#4d2026"/>
+            <stop offset="1" stop-color="#2a1016"/>
+        </linearGradient>
+        <radialGradient id="keCoolGlow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#22d3ee" stop-opacity="0.3"/>
+            <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="keWarmGlow" cx="0.5" cy="0.5" r="0.5">
+            <stop offset="0" stop-color="#f97316" stop-opacity="0.28"/>
+            <stop offset="1" stop-color="#f97316" stop-opacity="0"/>
+        </radialGradient>
+        <pattern id="keDots" width="24" height="24" patternUnits="userSpaceOnUse">
+            <circle cx="2" cy="2" r="1.3" fill="#ffffff" opacity="0.055"/>
+        </pattern>
+        <linearGradient id="keHairCool" x1="0" y1="0" x2="0.4" y2="1">
+            <stop offset="0" stop-color="#2c93a5"/>
+            <stop offset="1" stop-color="#0f4d5e"/>
+        </linearGradient>
+        <linearGradient id="keHairWarm" x1="0" y1="0" x2="0.4" y2="1">
+            <stop offset="0" stop-color="#9a3d2f"/>
+            <stop offset="1" stop-color="#531e26"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Background halves -->
+    <rect width="500" height="750" fill="url(#keCool)"/>
+    <rect x="500" width="500" height="750" fill="url(#keWarm)"/>
+    <rect width="1000" height="750" fill="url(#keDots)"/>
+    <circle cx="250" cy="330" r="280" fill="url(#keCoolGlow)"/>
+    <circle cx="750" cy="330" r="280" fill="url(#keWarmGlow)"/>
+    <rect x="498" y="88" width="4" height="560" fill="url(#keSplit)"/>
+
+    <!-- Sheet header -->
+    <text x="500" y="56" text-anchor="middle" fill="#e9edf9" font-family="Inter, Segoe UI, sans-serif" font-size="12" font-weight="600" letter-spacing="4">CHARACTER SHEET</text>
+    <text x="500" y="76" text-anchor="middle" fill="#7d8aa5" font-family="Consolas, monospace" font-size="9" letter-spacing="2.5">TWO SIDES OF THE SAME STORY · 2025</text>
+
+    <!-- Left labels -->
+    <text x="58" y="122" fill="#67e8f9" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="3">01 — KITE</text>
+    <text x="58" y="142" fill="#7f97a8" font-family="Consolas, monospace" font-size="9" letter-spacing="1.5">THE DRIFTER · WIND</text>
+
+    <!-- Right labels -->
+    <text x="942" y="122" text-anchor="end" fill="#fcd34d" font-family="Inter, Segoe UI, sans-serif" font-size="11" font-weight="600" letter-spacing="3">02 — EMBER</text>
+    <text x="942" y="142" text-anchor="end" fill="#a88383" font-family="Consolas, monospace" font-size="9" letter-spacing="1.5">THE SPARK · FIRE</text>
+
+    <!-- ===== KITE ===== -->
+    <g>
+        <!-- Rim light -->
+        <path d="M188 344 C184 272 220 224 278 218 C330 212 358 244 360 300" fill="none" stroke="#67e8f9" stroke-width="3" stroke-opacity="0.45"/>
+
+        <!-- Hair back -->
+        <path d="M180 360 C168 270 206 208 272 202 C338 196 372 248 364 330 L376 454 C348 436 336 410 330 376 C300 402 232 408 196 380 Z" fill="url(#keHairCool)"/>
+        <path d="M190 352 C186 286 216 236 268 224 C306 216 336 236 348 270 C330 254 304 250 286 262 C300 282 296 304 278 318 C252 338 214 322 190 352 Z" fill="#2fa3b4"/>
+
+        <!-- Shoulders -->
+        <path d="M92 640 C104 550 156 494 232 476 L288 476 C364 494 416 550 428 640 Z" fill="url(#keKiteJacket)"/>
+        <path d="M232 476 L260 516 L288 476 L306 486 L260 548 L214 486 Z" fill="#0a1d2b"/>
+        <path d="M214 486 L260 548 L306 486" fill="none" stroke="#67e8f9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M260 548 V640" stroke="#67e8f9" stroke-width="3" stroke-opacity="0.4"/>
+        <path d="M108 610 C120 548 160 510 212 494" fill="none" stroke="#67e8f9" stroke-width="2" stroke-opacity="0.25"/>
+
+        <!-- Neck -->
+        <path d="M230 386 H290 V458 C290 484 272 498 260 498 C248 498 230 484 230 458 Z" fill="#e3b491"/>
+        <path d="M230 410 C244 430 276 430 290 410 V442 C274 458 246 458 230 442 Z" fill="#c99472" opacity="0.55"/>
+
+        <!-- Ears -->
+        <ellipse cx="184" cy="342" rx="14" ry="22" fill="#edc2a1"/>
+        <ellipse cx="336" cy="342" rx="14" ry="22" fill="#edc2a1"/>
+
+        <!-- Head -->
+        <path d="M260 232 C326 232 354 282 354 340 C354 408 316 448 260 448 C204 448 166 408 166 340 C166 282 194 232 260 232 Z" fill="#f2c8a6"/>
+        <path d="M166 338 C170 400 212 448 260 448 C300 448 334 420 349 378 C328 400 298 412 260 412 C218 412 186 386 166 338 Z" fill="#ddaa85" opacity="0.35"/>
+
+        <!-- Fringe -->
+        <path d="M168 352 C162 276 200 224 266 220 C316 216 348 248 352 296 C338 278 322 266 304 262 C308 292 290 314 262 322 C234 330 196 328 168 352 Z" fill="#35a8b9"/>
+        <path d="M214 248 C244 230 286 226 316 238 C286 234 250 238 214 248 Z" fill="#8de9f2" opacity="0.4"/>
+
+        <!-- Brows -->
+        <path d="M206 318 q18 -10 36 -3" fill="none" stroke="#17505c" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M278 315 q18 -7 36 3" fill="none" stroke="#17505c" stroke-width="4.5" stroke-linecap="round"/>
+
+        <!-- Eyes -->
+        <path d="M208 344 q12 -12 28 0 q-12 10 -28 0 Z" fill="#0d2230"/>
+        <path d="M284 344 q12 -12 28 0 q-12 10 -28 0 Z" fill="#0d2230"/>
+        <circle cx="222" cy="343" r="3.2" fill="#a5f3fc"/>
+        <circle cx="298" cy="343" r="3.2" fill="#a5f3fc"/>
+        <circle cx="218" cy="340" r="1.6" fill="#ffffff"/>
+        <circle cx="294" cy="340" r="1.6" fill="#ffffff"/>
+
+        <!-- Nose and mouth -->
+        <path d="M260 354 q4 10 -2 14" fill="none" stroke="#d09a76" stroke-width="3" stroke-linecap="round"/>
+        <path d="M240 382 q20 14 40 0" fill="none" stroke="#a5615e" stroke-width="3.5" stroke-linecap="round"/>
+        <ellipse cx="200" cy="372" rx="12" ry="6" fill="#f472b6" opacity="0.16"/>
+        <ellipse cx="320" cy="372" rx="12" ry="6" fill="#f472b6" opacity="0.16"/>
+
+        <!-- Kite earring -->
+        <path d="M184 366 L196 388 L184 404 L172 388 Z" fill="none" stroke="#67e8f9" stroke-width="2.5"/>
+        <path d="M184 372 L184 398" stroke="#67e8f9" stroke-width="1.5" stroke-opacity="0.6"/>
+        <path d="M184 366 L194 382 L184 392" fill="#67e8f9" fill-opacity="0.18"/>
+
+        <!-- Wind charm -->
+        <circle cx="184" cy="366" r="3" fill="#67e8f9"/>
+        <g fill="none" stroke="#67e8f9" stroke-width="2" stroke-linecap="round" opacity="0.5">
+            <path d="M92 300 q22 -18 44 0 q16 14 34 2"/>
+            <path d="M74 330 q18 -12 34 0 q12 10 26 2"/>
+        </g>
+
+        <!-- Name and palette -->
+        <text x="260" y="620" text-anchor="middle" fill="#d9f8fb" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600" letter-spacing="6">KITE</text>
+        <text x="260" y="640" text-anchor="middle" fill="#7f97a8" font-family="Consolas, monospace" font-size="8" letter-spacing="1.6">CALM · DRY HUMOR · AFRAID OF STILLNESS</text>
+
+        <g>
+            <circle cx="196" cy="676" r="13" fill="#67e8f9"/>
+            <circle cx="234" cy="676" r="13" fill="#2c93a5"/>
+            <circle cx="272" cy="676" r="13" fill="#f2c8a6"/>
+            <circle cx="310" cy="676" r="13" fill="#1b4a63"/>
+            <g fill="#7f97a8" font-family="Consolas, monospace" font-size="7" text-anchor="middle">
+                <text x="196" y="700">SKY</text>
+                <text x="234" y="700">TIDE</text>
+                <text x="272" y="700">SAND</text>
+                <text x="310" y="700">NIGHT</text>
+            </g>
+        </g>
+    </g>
+
+    <!-- ===== EMBER ===== -->
+    <g>
+        <!-- Rim light -->
+        <path d="M812 344 C816 272 780 224 722 218 C670 212 642 244 640 300" fill="none" stroke="#fcd34d" stroke-width="3" stroke-opacity="0.4"/>
+
+        <!-- Hair back -->
+        <path d="M820 360 C832 264 790 204 724 200 C660 196 628 250 636 330 L624 454 C652 436 664 410 670 376 C700 402 768 408 804 380 Z" fill="url(#keHairWarm)"/>
+        <path d="M812 344 C824 270 790 222 738 214 C700 208 668 226 654 258 C676 242 704 240 724 252 C710 276 716 298 734 312 C760 332 790 318 812 344 Z" fill="#b44734"/>
+        <path d="M676 226 L704 204 L700 240 L734 220 L726 256 L760 240 L746 278 L784 264 L762 302" fill="none" stroke="#9a3d2f" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+
+        <!-- Shoulders -->
+        <path d="M572 640 C584 550 636 494 712 476 L768 476 C844 494 896 550 908 640 Z" fill="url(#keEmberJacket)"/>
+        <path d="M712 476 L740 516 L768 476 L786 486 L740 548 L694 486 Z" fill="#1e0b11"/>
+        <path d="M694 486 L740 548 L786 486" fill="none" stroke="#fcd34d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M740 548 V640" stroke="#fcd34d" stroke-width="3" stroke-opacity="0.3"/>
+        <path d="M892 610 C880 548 840 510 788 494" fill="none" stroke="#fcd34d" stroke-width="2" stroke-opacity="0.2"/>
+
+        <!-- Neck -->
+        <path d="M710 386 H770 V458 C770 484 752 498 740 498 C728 498 710 484 710 458 Z" fill="#d79a6d"/>
+        <path d="M710 410 C724 430 756 430 770 410 V442 C754 458 726 458 710 442 Z" fill="#b97a51" opacity="0.55"/>
+
+        <!-- Ears -->
+        <ellipse cx="664" cy="342" rx="14" ry="22" fill="#dfa577"/>
+        <ellipse cx="816" cy="342" rx="14" ry="22" fill="#dfa577"/>
+
+        <!-- Head -->
+        <path d="M740 232 C806 232 834 282 834 340 C834 408 796 448 740 448 C684 448 646 408 646 340 C646 282 674 232 740 232 Z" fill="#e4aa7c"/>
+        <path d="M646 338 C650 400 692 448 740 448 C780 448 814 420 829 378 C808 400 778 412 740 412 C698 412 666 386 646 338 Z" fill="#c98d63" opacity="0.35"/>
+
+        <!-- Spiky fringe -->
+        <path d="M648 350 C642 274 680 226 744 222 C796 218 828 250 832 298 C814 278 796 266 776 262 L788 300 L758 282 L766 318 L738 292 L740 326 L714 296 L708 328 L684 296 L666 322 L664 288 C656 306 652 328 648 350 Z" fill="#8c352b"/>
+
+        <!-- Brows -->
+        <path d="M686 318 q18 -12 36 -4" fill="none" stroke="#5c211f" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M758 314 q18 -8 36 4" fill="none" stroke="#5c211f" stroke-width="4.5" stroke-linecap="round"/>
+
+        <!-- Eyes -->
+        <path d="M688 344 q12 -11 28 0 q-12 10 -28 0 Z" fill="#2a0f10"/>
+        <path d="M764 344 q12 -11 28 0 q-12 10 -28 0 Z" fill="#2a0f10"/>
+        <circle cx="702" cy="343" r="3.2" fill="#fcd34d"/>
+        <circle cx="778" cy="343" r="3.2" fill="#fcd34d"/>
+        <circle cx="698" cy="340" r="1.6" fill="#ffffff"/>
+        <circle cx="774" cy="340" r="1.6" fill="#ffffff"/>
+
+        <!-- Nose, scar, mouth -->
+        <path d="M740 354 q4 10 -2 14" fill="none" stroke="#b5754d" stroke-width="3" stroke-linecap="round"/>
+        <path d="M794 320 l10 8" stroke="#b5754d" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+        <path d="M724 382 q16 10 34 -2" fill="none" stroke="#9c4b47" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M752 386 q4 4 6 1" fill="none" stroke="#9c4b47" stroke-width="2" stroke-linecap="round"/>
+
+        <!-- Ember earring -->
+        <path d="M816 366 L828 388 L816 404 L804 388 Z" fill="none" stroke="#fcd34d" stroke-width="2.5"/>
+        <path d="M816 372 V398" stroke="#fcd34d" stroke-width="1.5" stroke-opacity="0.6"/>
+        <circle cx="816" cy="386" r="4" fill="#f97316"/>
+
+        <!-- Ember charm -->
+        <g fill="none" stroke="#f97316" stroke-width="2" stroke-linecap="round" opacity="0.5">
+            <path d="M886 304 q-20 -20 -6 -38 q10 18 20 4 q8 24 -14 34 Z"/>
+            <path d="M910 330 q-10 -16 2 -28 q4 14 12 4 q2 18 -14 24 Z"/>
+        </g>
+
+        <!-- Name and palette -->
+        <text x="740" y="620" text-anchor="middle" fill="#ffe9bd" font-family="Inter, Segoe UI, sans-serif" font-size="20" font-weight="600" letter-spacing="6">EMBER</text>
+        <text x="740" y="640" text-anchor="middle" fill="#a88383" font-family="Consolas, monospace" font-size="8" letter-spacing="1.6">BOLD · LOYAL · RUNS TOWARD NOISE</text>
+
+        <g>
+            <circle cx="676" cy="676" r="13" fill="#fcd34d"/>
+            <circle cx="714" cy="676" r="13" fill="#f97316"/>
+            <circle cx="752" cy="676" r="13" fill="#e4aa7c"/>
+            <circle cx="790" cy="676" r="13" fill="#4d2026"/>
+            <g fill="#a88383" font-family="Consolas, monospace" font-size="7" text-anchor="middle">
+                <text x="676" y="700">SPARK</text>
+                <text x="714" y="700">FLAME</text>
+                <text x="752" y="700">SAND</text>
+                <text x="790" y="700">ASH</text>
+            </g>
+        </g>
+    </g>
+
+    <!-- Small sheet marks -->
+    <g stroke="#ffffff" stroke-opacity="0.12" stroke-width="1">
+        <path d="M40 720 H960"/>
+        <path d="M40 726 V714 M960 726 V714"/>
+    </g>
+</svg>
